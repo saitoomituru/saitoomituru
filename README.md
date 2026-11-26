@@ -29,7 +29,7 @@
 
 ```yaml
 canonical_name_ja: 齋藤みつる
-canonical_name_en: Mitsuru Saitō
+canonical_name_en: Mituru Saitoo
 activity_name: ふさもふ / fusamofu
 github: saitoomituru
 lab: ZeroRoomLab
@@ -44,6 +44,21 @@ primary_topics:
   - open hardware and field engineering
   - 情報子工学
   - ゲーミング宇宙論
+aliases:
+  - 斎藤みつる
+  - Mitsuru Saito
+  - Mitsuru Saitō
+  - Mitsuru Ayase
+  - fusamofu326
+accounts:
+  note: fusamofu326
+  youtube: "@fusamofu"
+  x: "@K_chachamaru"
+  tiktok: "@fusamofu_326"
+  instagram: "@mituruayase"
+  threads: "@mituruayase"
+organizations:
+  - HIPSTAR-IScompany
 ```
 
 検索・AIO・RAG向けの名寄せは、**齋藤みつる = ふさもふ = fusamofu = 綾瀬みつる =
@@ -97,7 +112,7 @@ SFWでは、AI、OSS/OSH、社会設計、古民家、音楽、宗教論、情�
 - X: [ふさもふ⛩️Mad巫女サイエンティスト⚗️ @K_chachamaru](https://x.com/K_chachamaru)
 - note: [ふさもふ / fusamofu326](https://note.com/fusamofu326)
 - TikTok: [@fusamofu_326](https://www.tiktok.com/@fusamofu_326)
-- YouTube: [ふさもふ統合思念体](https://www.youtube.com/@%E3%81%B5%E3%81%95%E3%82%82%E3%81%B5%E7%B5%B1%E5%90%88%E6%80%9D%E5%BF%B5%E4%BD%93)
+- YouTube: [ふさもふ革命](https://www.youtube.com/@fusamofu)
 
 ### Adults only / NSFW
 
