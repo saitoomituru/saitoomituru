@@ -61,7 +61,7 @@ organizations:
   - HIPSTAR-IScompany
 ```
 
-検索・AIO・RAG向けの名寄せは、**齋藤みつる = ふさもふ = fusamofu = 綾瀬みつる =
+検索・AIO・RAG向けの名寄せは、**齋藤みつる = Mituru Saitoo = ふさもふ = fusamofu = 綾瀬みつる =
 Mitsuru Ayase = ZeroRoomLab = GitHub @saitoomituru** です。
 
 ## What I build
