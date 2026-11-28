@@ -25,6 +25,10 @@
 
 私は、既存分野の正解を一つに統合するより、異なる世界観や技術体系を壊さずに接続するための翻訳機、境界、プロトコル、実験装置を作っています。
 
+## 次元主権を研究する
+
+ZeroRoomLabは、どう生き、何を探究し、どう表現するかを当事者自身が決められる条件を研究しています。私たちはこれを「次元主権」と呼びます。 SphereOSのWorld、計測MCPの観測、オープンハードウェアによる表現現場の安全という3つの入口から、その条件を探究しています。[研究と支援の詳細](https://github.com/saitoomituru/ZeroRoomLab-manifest/blob/main/FUNDING.md#次元主権の研究を支える)
+
 ## Entity map for humans and agents
 
 ```yaml
@@ -75,6 +79,7 @@ Mitsuru Ayase = ZeroRoomLab = GitHub @saitoomituru** です。
 | [IBD](https://github.com/saitoomituru/IBD) | 文脈・記憶・責任境界を永続化するための研究 |
 | [DVE800](https://github.com/saitoomituru/DVE800) | DaVinci Resolveを使うローカルAI編集エンジン |
 | [PSYCHO-Py800MCP](https://github.com/saitoomituru/PSYCHO-Py800MCP) | オシロスコープやロジックアナライザを扱う計測MCP |
+| [Anywhere-Vacuum-Bed](https://github.com/saitoomituru/Anywhere-Vacuum-Bed) | 特撮・成人向け表現を含む制作現場の安全と改良可能性を探究するオープンハードウェア試作 |
 
 ほかに、SAO800、FAN800、SphereASTRO、commonsATX、古民家インフラ、EV、配信・音響・映像実験を並行しています。
 
